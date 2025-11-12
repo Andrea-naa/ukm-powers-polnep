@@ -1,0 +1,265 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: white;
+  color: black;
+}
+
+/* ========== HEADER ========== */
+.header-with-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.3); 
+  backdrop-filter: blur(8px); 
+  -webkit-backdrop-filter: blur(8px); 
+  color: white;
+  padding: 10px 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.left-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 12px;
+}
+
+.site-title {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.main-menu {
+  display: flex;
+  gap: 30px; 
+  flex-wrap: wrap; 
+}
+
+
+.main-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.main-menu a:hover {
+  background: linear-gradient(to right, red, yellow);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.menu-toggle {
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 30px;
+  color: rgb(223, 223, 223);
+}
+
+/* Overlay Menu */
+.overlay-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0, 0, 0);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  transition: 0.3s ease;
+}
+
+.overlay-menu.show {
+  display: flex;
+}
+
+.menu-links a {
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.menu-links .login-btn {
+  margin-top: 20px;
+  background-color: rgb(247, 247, 247);
+  color: red;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  text-align: center;
+}
+
+.menu-links a:hover {
+  color: yellow;
+}
+
+section {
+  padding: 20px;
+  margin-top: 80px;
+}
+
+.footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  gap: 20px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+  flex: 1 1 250px;
+}
+
+.footer h3,
+.footer h4 {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: yellow;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.article-item {
+  display: flex;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #ffffff, #f8faff);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.8s ease forwards;
+  opacity: 0;
+}
+
+.article-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.article-item img {
+  width: 420px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.article-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.article-content h3 {
+  font-size: 35px;
+}
+
+.article-content a {
+  font-size: 1.25em;
+  font-weight: 600;
+  color: #1d4ed8;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.article-content a:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.article-content p {
+  font-size: 1em;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.article-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.article-item:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.article-item:nth-child(3) {
+  animation-delay: 0.5s;
+}

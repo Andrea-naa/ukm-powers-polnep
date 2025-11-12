@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="form.css" />
+    <style>
+      .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+      }
+
+      .modal-content {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        max-width: 400px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .modal-content h2 {
+        margin-top: 0;
+        color: yellow;
+      }
+
+      .close-btn {
+        margin-top: 20px;
+        background-color: red;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      .close-btn:hover {
+        background-color: darkred;
+      }
+
+      .footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  gap: 20px;
+}
+
+.footer-left, .footer-center, .footer-right {
+  flex: 1 1 250px;
+}
+
+.footer h3, .footer h4 {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: yellow;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #aaa;
+}
+    </style>
+  </head>
+  <body>
+<header class="header-with-menu">
+  <div class="left-section">
+    <img src="galery/logo powers.png" alt="Logo" class="logo" />
+    <h1 class="site-title">POWERS POLNEP</h1>
+  </div>
+  <nav class="main-menu">
+    <a href="home.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="artikel.html">Article</a>
+  </nav>
+</header>
+
+    <section class="form-container">
+      <form id="daftarForm">
+        <div class="form-group">
+          <label>Name</label><input type="text" required />
+        </div>
+        <div class="form-group">
+          <label>NIM</label><input type="text" required />
+        </div>
+        <div class="form-group">
+          <label>Generation</label><input type="text" required />
+        </div>
+        <div class="form-group">
+          <label>Gender</label>
+          <select required>
+            <option value="">--Select One--</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Major</label><input type="text" required />
+        </div>
+        <div class="form-group">
+          <label>Study Program</label><input type="text" required />
+        </div>
+        <div class="form-group">
+          <label>Email</label><input type="email" required />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label><input type="tel" required />
+        </div>
+        <div class="form-group"><button type="submit">Submit</button></div>
+      </form>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalTerimaKasih">
+      <div class="modal-content">
+        <h2>Thank you for registering!</h2>
+        <p>We will call you soon.</p>
+        <button class="close-btn" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+  <div class="footer-content">
+    <div class="footer-left">
+      <h3>POWERS UKM</h3>
+      <p>Politeknik Negeri Pontianak</p>
+      <p>Jl. Ahmad Yani, Pontianak, Kalimantan Barat</p>
+    </div>
+
+    <div class="footer-center">
+      <h4>Contact Us</h4>
+      <p>Email: powers@polnep.ac.id</p>
+      <p>IG: <a href="https://instagram.com/powers_polnep" target="_blank">@powers_polnep</a></p>
+      <p>WA: <a href="https://wa.me/62895600408682" target="_blank">+62 895 6004 08682</a></p>
+    </div>
+
+    <div class="footer-right">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#"><img src="galery/icon/ig.png" alt="Instagram"></a>
+        <a href="#"><img src="galery/icon/wa.png" alt="WhatsApp"></a>
+        <a href="#"><img src="galery/icon/mail.png" alt="Email"></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 UKM POWERS POLNEP. All Rights Reserved.</p>
+  </div>
+
+    <script>
+      function closeModal() {
+        document.getElementById("modalTerimaKasih").style.display = "none";
+      }
+
+      document
+        .getElementById("daftarForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          this.reset();
+          document.getElementById("modalTerimaKasih").style.display = "flex";
+        });
+    </script>
+  </body>
+</html>

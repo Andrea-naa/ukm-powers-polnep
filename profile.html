@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - POWERS</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .division-section {
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: auto;
+        text-align: center;
+      }
+
+      .division-section h2 {
+        font-size: 28px;
+        color: #213a5c;
+        margin-bottom: 30px;
+      }
+
+      .division-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .division-card {
+        background: linear-gradient(135deg, #f9fafb, #ffffff);
+        border-left: 6px solid #3b82f6;
+        padding: 20px;
+        border-radius: 16px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .division-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+      }
+
+      .division-card h3 {
+        font-size: 20px;
+        color: #1e3a8a;
+        margin-bottom: 10px;
+      }
+
+      .division-card p {
+        font-size: 15px;
+        color: #374151;
+        line-height: 1.6;
+      }
+      ul {
+        list-style-type: none;
+        padding-left: 0;
+      }
+
+      .division-section {
+        margin-top: 20px; 
+      
+
+      .header-with-menu {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgba(0, 0, 0, 0.3); 
+        backdrop-filter: blur(8px); 
+        -webkit-backdrop-filter: blur(8px); 
+        color: white;
+        padding: 10px 20px;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+
+      .left-section {
+        display: flex;
+        align-items: center;
+      }
+
+      .logo {
+        width: 50px;
+        height: 50px;
+        margin-right: 12px;
+      }
+
+      .site-title {
+        color: white;
+        font-size: 22px;
+        font-weight: bold;
+        margin: 0;
+      }
+
+
+      .main-menu {
+        display: flex;
+        gap: 30px; 
+        flex-wrap: wrap; 
+      }
+
+
+      .main-menu a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+        transition: 0.3s;
+        position: relative;
+      }
+
+      .main-menu a:hover {
+        background: linear-gradient(to right, red, yellow);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+        }
+    </style>
+  </head>
+  <body>
+<header class="header-with-menu">
+  <div class="left-section">
+    <img src="galery/logo powers.png" alt="Logo" class="logo" />
+    <h1 class="site-title">POWERS POLNEP</h1>
+  </div>
+  <nav class="main-menu">
+    <a href="home.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="artikel.html">Article</a>
+  </nav>
+</header>
+
+    <section class="division-section">
+        <h2 style="color: #ef4444" >About POWERS</h2>
+      <p>
+        <strong>POWERS</strong> 
+        <em style="font-style: normal;">Polnep Most Wanted Speakers Society, abbreviated as POWERS, is one of the student activity units (UKM) at Polnep. POWERS is also one of the UKMs that focuses on the English language. This organization was established for students who wish to deepen their English skills through classroom learning as well as various events organized by POWERS
+      </p>
+
+      <h2 style="color: #ef4444">Vision</h2>
+      <ul>
+        <li>We trust what we do</li>
+        <li>We trust we can do</li>
+        <li>We are Impressive</li>
+      </ul>
+
+
+        <h2 style="color: #ef4444" >Mission</h2>
+      <ul>
+        <li>Providing interactive and engaging activities to enhance English speaking, listening, reading, and writing skills.</li>
+        <li>Building a supportive community where members can practice English without the fear of making mistakes.</li>
+        <li>Integrating fun and educational learning methods to make English accessible and enjoyable for everyone.</li>
+        <li>
+          Promote teamwork, responsibility, and contribution in all
+          organizational activities
+        </li>
+      </ul>
+      
+
+      <h2 style="color: #ef4444">POWERS Divisions</h2>
+      <div class="division-container">
+        <div class="division-card" style="border-left-color: #facc15">
+          <h3>🎓 Education</h3>
+          <p style="font-style: italic;">
+            The Education Division is responsible for delivering educational
+            sessions and monitoring the use of English among POWERS members,
+            aiming to improve their language skills.
+          </p>
+        </div>
+
+        <div class="division-card" style="border-left-color: #facc15">
+          <h3>👥 Member Development</h3>
+          <p style="font-style: italic;">
+            This division keeps track of member attendance and participation in
+            all POWERS events, supporting the growth and engagement of every
+            individual.
+          </p>
+        </div>
+
+        <div class="division-card" style="border-left-color: #facc15">
+          <h3>📣 Public Relations</h3>
+          <p style="font-style: italic;">
+            Public Relations handles the creation of visual content for events
+            and manages all social media platforms, ensuring consistent
+            communication and branding of POWERS.
+          </p>
+        </div>
+
+        <div class="division-card" style="border-left-color: #facc15">
+          <h3>🎉 Event Organizer</h3>
+          <p style="font-style: italic;">
+            The Event Organizer division plans, coordinates, and executes all
+            events held by POWERS, ensuring smooth implementation and effective
+            delivery of activities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-left">
+          <h3>POWERS</h3>
+          <p>Politeknik Negeri Pontianak</p>
+          <p>Jl. Ahmad Yani, Pontianak, Kalimantan Barat</p>
+        </div>
+
+        <div class="footer-center">
+          <h4>Contact Us</h4>
+          <p>Email: powers@polnep.ac.id</p>
+          <p>
+            IG:
+            <a href="https://instagram.com/powers_polnep" target="_blank"
+              >@powers_polnep</a
+            >
+          </p>
+          <p>
+            WA:
+            <a href="https://wa.me/62895600408682" target="_blank"
+              >+62 895 6004 08682</a
+            >
+          </p>
+        </div>
+
+        <div class="footer-right">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><img src="galery/icon/ig.png" alt="Instagram" /></a>
+            <a href="#"><img src="galery/icon/wa.png" alt="WhatsApp" /></a>
+            <a href="#"><img src="galery/icon/mail.png" alt="Email" /></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 POWERS POLNEP. All Rights Reserved.</p>
+      </div>
+    </footer>
+    </script>
+  </body>
+</html>

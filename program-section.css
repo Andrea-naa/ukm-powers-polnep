@@ -1,0 +1,90 @@
+/* Program Section Styles */
+.program-section {
+  background-color: #fff8dc; /* light yellow background */
+  padding: 40px 20px 30px;
+  margin-top: -10px;
+  text-align: center;
+}
+
+.program-title {
+  font-size: 2.5em;
+  font-weight: 900;
+  color: #d2a106; /* golden yellow */
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 3px rgba(210, 161, 6, 0.4);
+}
+
+.program-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.program-card {
+  background: linear-gradient(135deg, #f9d976, #f39f86); /* yellow gradient */
+  border-radius: 20px;
+  padding: 25px 20px 30px;
+  width: 220px;
+  box-shadow: 0 8px 15px rgba(243, 159, 134, 0.4);
+  color: #4a3c1a; /* dark brown text */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin: 0 0 25px 0;
+  text-align: center;
+  transform: rotate(-2deg);
+}
+
+.program-card:nth-child(even) {
+  transform: rotate(2deg);
+}
+
+.program-card:hover {
+  transform: rotate(0deg) scale(1.05);
+  box-shadow: 0 12px 20px rgba(243, 159, 134, 0.6);
+  cursor: pointer;
+}
+
+.program-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+.program-card h3 {
+  color: #4a3c1a;
+  font-weight: 700;
+  line-height: 1.4;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.program-card p {
+  font-size: 14px;
+  color: #4a3c1a;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .program-section {
+    padding: 40px 20px 30px;
+    margin-top: -10px;
+  }
+  .program-card {
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 20px;
+    transform: rotate(0deg) !important;
+  }
+  .program-title {
+    font-size: 2.5em;
+  }
+  .program-card h3 {
+    font-size: 15px;
+  }
+}
